@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/OlgaCoder12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF9C&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Olga+%F0%9F%91%8B;4th-year+Computer+Science+student;Artificial+Intelligence+%7Python+Operating+Systems;Computer+Vision+%7" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF9C&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Olga+%F0%9F%91%8B;4th-year+Computer+Science+student;Artificial+Intelligence+%7C+Python+%7C+Operating+Systems;Computer+Vision" alt="Typing animation" />
 </a>
 
 </div>
@@ -19,7 +19,6 @@ class Olga:
     role     = "Computer Science student (4th year)"
     location = "Athens, Greece 🇬🇷"
     interests = ["Artificial Intelligence", "Computer Vision"]
-    currently = "Building my portfolio and preparing for my internship"
     languages = ["Python", "C", "Java"]   # edit to match what you actually use
 
     def say_hi(self):
