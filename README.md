@@ -19,7 +19,7 @@ class Olga:
     role     = "Computer Science student (4th year)"
     location = "Athens, Greece 🇬🇷"
     interests = ["Artificial Intelligence", "Computer Vision"]
-    languages = ["Python", "C", "Java"]  
+    languages = ["Python", "Java", "C"]  
 
     def say_hi(self):
         return "Thanks for stopping by! 🚀"
