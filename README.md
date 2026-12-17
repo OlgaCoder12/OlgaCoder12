@@ -50,9 +50,7 @@ class Olga:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/-OlgaCoder12-181717?logo=github&logoColor=white&style=flat-square)](https://github.com/OlgaCoder12)
-<!-- Add LinkedIn when you have it, e.g.:
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/olga-petala/)
--->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
